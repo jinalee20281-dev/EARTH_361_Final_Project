@@ -1,13 +1,12 @@
 # EARTH_361_Final_Project
 
-**Data**
-Stations: 
-
+**Data**  
+Stations:  
 San Francisco - 9414290  
 Boston - 8443970  
 Pensacola - 8729840  
 
-1. Tides/Water Levels
+**Tides/Water Levels**  
 On NOAA, this is called "Water Levels", and it describes the verified hourly height water level data for the specific station.  
 Data: MSL (mean sea level)  
 Units: metric (meters)  

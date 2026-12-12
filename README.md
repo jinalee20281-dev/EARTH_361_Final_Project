@@ -1,5 +1,7 @@
 # EARTH_361_Final_Project
 
+Used Python version 3.13.9, and libraries pandas, numpy, and matplotlib. 
+
 **Data**  
 Stations:  
 San Francisco - 9414290  
@@ -7,7 +9,7 @@ Boston - 8443970
 Pensacola - 8729840  
 
 **Tides/Water Levels**  
-On NOAA, this is called "Water Levels", and it describes the verified hourly height water level data for the specific station.  
+This infomation comes from NOAA Tides and Currents data. In NOAA, these tides and currents describes the verified hourly height water level data for the specific station. These CSV files can be downloaded by location on the NOAA website.  
 Data: MSL (mean sea level)  
 Units: metric (meters)  
 Time zone: GMT  
@@ -18,4 +20,6 @@ I chose the settings above for the data due to a few reasons. With MSL, we can e
 
 The variables in the file include Date, Time, predicted (ft), Preliminary (Ft), and Verified (ft).
 
-NOAA Harmonic Constituents -- https://tidesandcurrents.noaa.gov/stations.html?type=Harmonic+Constituents
+NOAA Harmonic Constituents -- https://tidesandcurrents.noaa.gov/stations.html?type=Harmonic+Constituents (no downloadable table or CSV file)
+
+The processed figures and tables were generated and downloaded from VS Code, then uploaded to GitHub. 
